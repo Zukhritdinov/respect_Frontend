@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kitob do'koni — React + FastAPI + PostgreSQL kursi</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📚</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Chap panel: darslar ro'yxati -->
+  <aside id="sidebar">
+    <a class="brand" href="#/dars/1">
+      <span class="brand-icon">📚</span>
+      <span>
+        <span class="brand-title">Kitob do'koni</span>
+        <span class="brand-sub">React · FastAPI · PostgreSQL</span>
+      </span>
+    </a>
+    <div class="progress"><div class="progress-bar" id="progressBar"></div></div>
+    <div class="progress-text" id="progressText"></div>
+    <input id="search" type="search" placeholder="Dars qidirish…" autocomplete="off">
+    <nav id="lessonList"></nav>
+  </aside>
+
+  <!-- Mobil qurilmada ro'yxatni ochish tugmasi -->
+  <button id="menuBtn" type="button" aria-label="Darslar ro'yxati">☰ Darslar</button>
+
+  <!-- O'ng tomon: tanlangan dars -->
+  <main id="content"></main>
+
+  <!-- Darslar (manba/build.py yaratadi) va sahifani chizuvchi dastur -->
+  <script src="js/course.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
